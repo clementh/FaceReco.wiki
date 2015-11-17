@@ -6,4 +6,3 @@ http://sebastianraschka.com/Articles/2014_pca_step_by_step.html
 
 NB : indications du prof, dans PCA, utiliser la méthode SVD (même méthode que le groupe 'NOTATION DE FILM')
 
-blablablablablablabla
