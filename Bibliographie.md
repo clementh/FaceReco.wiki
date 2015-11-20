@@ -1,3 +1,6 @@
+* Détection de visage sur l'image : 
+    + http://axelbellec.fr/articles/facial-recognition/
+
 * Algorithmes les plus utilisés : 
     + http://www.dreamlabs.eu/nmorizet/wp-content/uploads/2013/03/Revue-des-Algorithmes-PCA-LDA-et-EBGM-utilise%CC%81s-en-reconnaissance-2D-du-visage-pour-la-biome%CC%81trie-MajecSCTIC-2006.pdf
 
