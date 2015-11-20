@@ -1,4 +1,4 @@
- Description du projet 6 : "FaceReco"
+# Description du projet 6 : "FaceReco"
 
 Notre projet consiste en l'analyse d'une série de photos de visages de 15 personnes avec quelques différences dans les expressions faciales, l'éclairage, etc... Le but est de pouvoir identifier ces différentes personnes sur les photos. 
 
