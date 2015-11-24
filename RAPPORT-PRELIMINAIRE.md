@@ -53,5 +53,5 @@ Nous pensons utiliser la Haar-cascade Detection se trouvant dans openCV (http://
 
 " Le but de la normalisation photomètrique est d’harmoniser la répartition des niveaux de gris de l’image. Elle permet de tendre vers un même nombre de pixels pour chacun des niveaux de l’histogramme. Cette opération vise à augmenter les nuances dans l’image et donc son contraste" (LIEN 2) 
 
-3) Reconnaissance du visage de chacun : nous allons utiliser la méthode de la PCA (ou en francais ACP : analyse en composante principale), qui a pour principe le suivant : étant donné un ensemble de visages, il s'agit tout d'abord de trouver les composantes principales de ces visages. 
+3)Reconnaissance du visage de chacun : nous allons utiliser la méthode de la PCA (ou en francais ACP : analyse en composante principale), qui a pour principe le suivant : étant donné un ensemble de visages, il s'agit tout d'abord de trouver les composantes principales de ces visages. 
 Si les résultats ne sont pas satisfaisants on utilisera la ADL (analyse discriminante linéaire) à la suite de la PCA.  (LIEN 2)
