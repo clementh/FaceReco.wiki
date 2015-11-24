@@ -19,6 +19,6 @@
 ***
 
 *Exemple programme de reconnaissance : 
-    +http://scikit-learn.org/stable/auto_examples/applications/face_recognition.html#example-applications-face-recognition-py
+    + http://scikit-learn.org/stable/auto_examples/applications/face_recognition.html#example-applications-face-recognition-py
 
 * **NB :** indications du prof, dans PCA, utiliser la méthode SVD (même méthode que le groupe 'NOTATION DE FILM')
