@@ -1,3 +1,6 @@
+* DOCUMENT TRES COMPLET SUR LA RECONNAISSANCE FACIALE : 
++ http://thibault.suzanne.free.fr/rapport_Suzanne_Maloudi.pdf
+
 * Détection de visage sur l'image : 
     + http://axelbellec.fr/articles/facial-recognition/
     + http://docs.opencv.org/master/d7/d8b/tutorial_py_face_detection.html#gsc.tab=0
