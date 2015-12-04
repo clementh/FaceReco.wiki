@@ -8,6 +8,7 @@ En effet elle demande que les images soient mises sous formes de vecteur ce qui 
 lien bibliographique (http://www.memoireonline.com/01/14/8585/m_Identification-des-personnes-par-reconnaissance-de-visage-pour-la-securite-d-une-institution-banca15.html)
 
 OPEN CV Eigenfaces : En C http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_tutorial.html
-                 Meme chose en python : http://bytefish.de/pdf/facerec_python.pdf
+
+Meme chose en python : http://bytefish.de/pdf/facerec_python.pdf
 
 *Code
