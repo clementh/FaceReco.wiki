@@ -10,6 +10,7 @@ lien bibliographique (http://www.memoireonline.com/01/14/8585/m_Identification-d
 OPEN CV Eigenfaces : En C http://docs.opencv.org/2.4/modules/contrib/doc/facerec/facerec_tutorial.html
 
 Meme chose en python : PCA et LDA : http://bytefish.de/pdf/facerec_python.pdf
+
 https://github.com/bytefish/facerec/tree/master/py/facerec
 
 *Code
